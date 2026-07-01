@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fabiha Nuva — Portfolio</title>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Inter:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <nav>
+    <div class="container nav-inner">
+
+      <a href="#" class="nav-logo">FSN<span>.</span></a>
+
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <a href="#contact" class="btn-primary" style="padding: 10px 20px; font-size: 0.82rem;">
+        Contact Me
+      </a>
+
+    </div>
+  </nav>
+
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="hero-inner">
+
+        <div class="hero-content">
+
+          <div class="hero-tag">
+            <span class="dot"></span>  
+            Available for Work
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm<br>
+            <span class="gradient-text">Fabiha Sanjeda Nuva</span>
+          </h1>
+
+          <p class="hero-desc">
+            A full-stack developer and ML enthusiast building intelligent,
+            secure, and user-focused software — from web apps to NLP pipelines.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn-primary">View My Work →</a>
+            <a href="#contact" class="btn-secondary">Get In Touch</a>
+          </div>
+
+        </div>
+
+        <div class="hero-visual">
+          <img src="nuva.jpg" alt="Profile picture of Fabiha Sanjeda Nuva" />
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <section class="section" id="about">
+    <div class="container">
+
+      <p class="section-label">Who I Am</p>
+
+      <div class="about-grid">
+        <div>
+          <div class="info-card">
+            <div class="ic-label">Location</div>
+            <div class="ic-value">📍 Sylhet, Bangladesh</div>
+          </div>
+          <div class="info-card">
+            <div class="ic-label">Status</div>
+            <div class="ic-value">🎓 Software Engineering Student</div>
+          </div>
+          <div class="info-card">
+            <div class="ic-label">Focus Areas</div>
+            <div class="ic-value">Full-Stack · ML/NLP · Security</div>
+          </div>
+          <div class="info-card">
+            <div class="ic-label">GitHub</div>
+            <div class="ic-value">
+              <a href="https://github.com/fabihanuva" target="_blank" style="color: var(--accent2);">
+                github.com/fabihanuva
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-bio">
+          <h2 class="section-title">Building things that<br>think and connect.</h2>
+
+          <p>
+            I'm a software engineering student with a deep interest in making systems that are
+            <strong>intelligent, full-stack, and secure by design</strong>. From crafting clean
+            React UIs to building NLP pipelines in Python, I love working across the entire stack.
+          </p>
+          <p>
+            My work spans academic coursework, group collaborations, and self-driven portfolio
+            projects — all pushed to GitHub. I've built a <strong>Sarcasm Detector</strong>
+            with TF-IDF + LinearSVC, a <strong>Food Delivery App "ChefNextDoor"</strong> using PHP, a full
+            <strong>Java food ordering system</strong>, and more.
+          </p>
+          <p>
+            When I'm not coding, I'm studying cybersecurity concepts and thinking about how
+            to make the web more trustworthy — <strong>one secure endpoint at a time</strong>.
+          </p>
+
+          <div class="tags-row">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">Tailwind CSS</span>
+            <span class="tag">Python</span>
+            <span class="tag">Java</span>
+            <span class="tag">C</span>
+            <span class="tag">C++</span>
+            <span class="tag">MySQL</span>
+            <span class="tag">MongoDB</span>
+            <span class="tag">PHP</span>
+            <span class="tag">node.js</span>
+            <span class="tag">React.js</span>
+            <span class="tag">JUnit 5</span>
+            <span class="tag">NLP</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+
+
+  <section class="section" id="projects">
+    <div class="container">
+
+      <p class="section-label">What I've Built</p>
+      <h2 class="section-title">Featured Projects</h2>
+      <p class="section-subtitle">
+        A selection of real-world projects from my studies and personal exploration.
+      </p>
+
+      <div class="projects-grid">
+
+        <div class="project-card" style="--card-color: #6c63ff;">
+          <div class="project-icon">🍽️</div>
+          <h3>ChefNextDoor</h3>
+          <p>
+            A home-cooked food delivery platform connecting customers with local home chefs.
+            Built with PHP 8 OOP MVC architecture and MySQL. Features role-based auth, dish
+            management, live order tracking, and a chef earnings dashboard.
+          </p>
+           <div class="project-tags">
+                <span class="tag">PHP 8</span>
+                <span class="tag">MySQL</span>
+                <span class="tag">Tailwind CSS</span>
+                <span class="tag">JavaScript</span>
+            </div>
+          <a href="https://github.com/fabihanuva/ChefNextDoor" target="_blank" class="project-link">
+            View on GitHub →
+          </a>
+        </div>
+
+        <div class="project-card" style="--card-color: #4ade80;">
+          <div class="project-icon">🤣</div>
+          <h3>Sarcasm Detector</h3>
+          <p>
+            An NLP model using TF-IDF vectorization and a calibrated LinearSVC to detect
+            sarcasm in news headlines. Includes a Semantic Contrast Engine and a Flask web interface.
+          </p>
+          <div class="project-tags">
+            <span class="tag">Python</span>
+            <span class="tag">Flask</span>
+            <span class="tag">Scikit-learn</span>
+            <span class="tag">NLP</span>
+          </div>
+          <a href="https://github.com/fabihanuva/sarcasm-detector" target="_blank" class="project-link">
+            View on GitHub →
+          </a>
+        </div>
+
+        <div class="project-card" style="--card-color: #f59e0b;">
+          <div class="project-icon">🍔</div>
+          <h3>MU Food Corner</h3>
+          <p>
+            A Java-based food ordering system demonstrating design patterns (Strategy, Observer, Factory).
+            Covered with JUnit 5 tests and submitted via structured GitHub commits.
+          </p>
+          <div class="project-tags">
+            <span class="tag">Java</span>
+            <span class="tag">JUnit 5</span>
+            <span class="tag">Design Patterns</span>
+          </div>
+          <a href="https://github.com/fabihanuva/FoodOrderingSystem" target="_blank" class="project-link">
+            View on GitHub →
+          </a>
+        </div>
+
+        <div class="project-card" style="--card-color: #f472b6;">
+          <div class="project-icon">🛍️</div>
+          <h3>UOMO Store</h3>
+          <p>
+            A Next.js e-commerce frontend built from a Figma reference with Tailwind CSS.
+            Pixel-perfect layout with a modular component architecture under src/components/home/.
+          </p>
+          <div class="project-tags">
+            <span class="tag">Next.js</span>
+            <span class="tag">Tailwind CSS</span>
+            <span class="tag">Figma</span>
+          </div>
+          <a href="https://github.com/fabihanuva/uomo" target="_blank" class="project-link">
+            View on GitHub →
+          </a>
+        </div>
+
+       <div class="project-card" style="--card-color: #6366f1;">
+           <div class="project-icon">💬</div>
+           <h3>ShopBot — NLP FAQ Chatbot</h3>
+           <p>
+            An NLP-powered FAQ chatbot that matches natural language questions
+            to answers using TF-IDF vectorization and cosine similarity. Features
+            a full preprocessing pipeline (NLTK), 100% accuracy on 15 paraphrased
+            test queries, and a standalone chat UI with dark mode and keyword highlighting.
+            </p>
+            <div class="project-tags">
+                <span class="tag">Python</span>
+                <span class="tag">NLTK</span>
+                <span class="tag">scikit-learn</span>
+                <span class="tag">NLP</span>
+                <span class="tag">TF-IDF</span>
+            </div>
+            <a href="https://github.com/fabihanuva/faq-chatbot-nlp" target="_blank" class="project-link">
+                View on GitHub →
+            </a>
+        </div>
+
+        <div class="project-card" style="--card-color: #2c5364;">
+            <div class="project-icon">🌐</div>
+            <h3>LinguaFlow</h3>
+            <p>
+             A real-time language translation web app built with React and Express,
+             featuring auto-translate on typing pause, translation history, shareable
+             links, dark/light mode, skeleton loading, offline detection, and PDF/TXT export — 
+             backed by a secure REST API proxy to protect credentials.
+            </p>
+            <div class="project-tags">
+                <span class="tag">React</span>
+                <span class="tag">Node.js</span>
+                <span class="tag">Express</span>
+                <span class="tag">REST API</span>
+                <span class="tag">CSS3</span>
+            </div>
+            <a href="https://github.com/fabihanuva/LinguaFlow" target="_blank" class="project-link">
+                View on GitHub →
+            </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <section class="section" id="contact">
+    <div class="container">
+
+      <p class="section-label">Get In Touch</p>
+      <h2 class="section-title" style="margin-bottom: 2.5rem;">Let's Work Together</h2>
+
+      <div class="contact-card">
+
+        <div class="contact-info">
+          <h3>Drop me a message</h3>
+          <p>I'm open to internships, collaborations, and freelance projects. Feel free to reach out!</p>
+
+          <div class="contact-link-item">
+            <div class="cl-icon">📧</div>
+            <div>
+              <div style="font-size: 0.75rem; color: var(--muted); margin-bottom: 2px;">Email</div>
+              <a href="mailto:nuva.swe@gmail.com">nuva.swe@gmail.com</a>
+            </div>
+          </div>
+
+          <div class="contact-link-item">
+            <div class="cl-icon">💻</div>
+            <div>
+              <div style="font-size: 0.75rem; color: var(--muted); margin-bottom: 2px;">GitHub</div>
+              <a href="https://github.com/fabihanuva" target="_blank">github.com/fabihanuva</a>
+            </div>
+          </div>
+
+          <div class="contact-link-item">
+            <div class="cl-icon">🔗</div>
+            <div>
+              <div style="font-size: 0.75rem; color: var(--muted); margin-bottom: 2px;">LinkedIn</div>
+              <a href="https://linkedin.com/in/fabiha-sanjeda" target="_blank">linkedin.com/in/fabiha-sanjeda</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form">
+
+          <div class="form-row">
+            <input type="text" placeholder="Your Name" />
+            <input type="email" placeholder="Your Email" />
+          </div>
+
+          <input type="text" placeholder="Subject" />
+
+          <textarea placeholder="Your message..."></textarea>
+
+          <button class="btn-primary" style="align-self: flex-start;">
+            Send Message 
+          </button>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <footer>
+    <div class="container">
+      <p>
+        Designed & Built by
+        <a href="https://github.com/fabihanuva" target="_blank">Fabiha Sanjeda Nuva</a>
+        &nbsp;·&nbsp; 2026
+      </p>
+    </div>
+  </footer>
+
+</body>
+</html>
